@@ -15,8 +15,6 @@ Electronic Information Engineering @ China University of Geosciences (Beijing)
 
 ### 关于我
 
-我关注「让系统可复现、可维护」这件事 —— 从嵌入式设备上的数据采集，到后端的存储与查询，再到用户能直接操作的界面。
-
 - 🔭 正在系统学习 **C#**：基础阶段已完成（14 个练习项目），下一步进入面向对象
 - 🧠 对 **AI 辅助开发** 与 **科学计算** 保持兴趣，喜欢把研究想法落成能跑起来的软件
 - 📍 北京
@@ -27,7 +25,7 @@ Electronic Information Engineering @ China University of Geosciences (Beijing)
 | --- | --- |
 | 语言 | C / C++ · Python · C# · JavaScript / TypeScript · SQL |
 | 嵌入式 & 物联网 | ESP8266 · MQTT 3.1.1 · Arduino |
-| 后端 & 数据 | Flask · SQLite · Pandas · NumPy / SciPy |
+| 后端 & 数据 | SQLite · Pandas · NumPy / SciPy |
 | 工具 | Git · Visual Studio · VS Code · Linux |
 
 ### 精选项目
